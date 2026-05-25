@@ -46,3 +46,6 @@ The server will start on http://localhost:8080📡 API EndpointsAll endpoints ar
 Register a new userGET/loginAuthenticate a userGET/listusers?pageNo=XRetrieve a paginated list of usersGET/search/listusers?keyword=X
 
 Search users by keywordPUT/update/{email}Update user detailsDELETE/delete/{email}Delete a user from the system
+
+
+*(Note: Don't forget to replace `YOUR_USERNAME` in the clone links with your actual GitHub username!)*
