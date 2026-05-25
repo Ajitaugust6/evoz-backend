@@ -26,10 +26,23 @@ A robust RESTful API built with Spring Boot to manage user data, authentication,
    ```bash
    git clone [https://github.com/YOUR_USERNAME/evoz-backend.git](https://github.com/YOUR_USERNAME/evoz-backend.git)
 
-   Database Setup: Open your MySQL client and create the required database:SQLCREATE DATABASE evozappdb;
-Configure Database Credentials:Update your src/main/resources/application.properties file with your local MySQL username and password:Propertiesspring.datasource.url=jdbc:mysql://localhost:3306/evozappdb
+   Database Setup:
+   Open your MySQL client and create the required database:
+   SQLCREATE DATABASE evozappdb;
+   
+Configure Database Credentials:
+Update your src/main/resources/application.properties file with your local MySQL username and password:
+Propertiesspring.datasource.url=jdbc:mysql://localhost:3306/evozappdb
 spring.datasource.username=root
 spring.datasource.password=your_password
 spring.jpa.hibernate.ddl-auto=update
-Run the Application:Run the Application.java file via your IDE, or use Maven via the terminal:Bashmvn spring-boot:run
-The server will start on http://localhost:8080📡 API EndpointsAll endpoints are prefixed with /evoz.MethodEndpointDescriptionPOST/registerRegister a new userGET/loginAuthenticate a userGET/listusers?pageNo=XRetrieve a paginated list of usersGET/search/listusers?keyword=XSearch users by keywordPUT/update/{email}Update user detailsDELETE/delete/{email}Delete a user from the system
+
+
+Run the Application:
+Run the Application.java file via your IDE, or use Maven via the terminal:Bashmvn spring-boot:run
+
+The server will start on http://localhost:8080📡 API EndpointsAll endpoints are prefixed with /evoz.MethodEndpointDescriptionPOST/register
+
+Register a new userGET/loginAuthenticate a userGET/listusers?pageNo=XRetrieve a paginated list of usersGET/search/listusers?keyword=X
+
+Search users by keywordPUT/update/{email}Update user detailsDELETE/delete/{email}Delete a user from the system
